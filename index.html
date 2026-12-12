@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#111511">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>SYREN — SKY MISSION</title>
+  <link rel="icon" href="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+  <link rel="stylesheet" href="mission.css">
+  <script src="mission.js" defer></script>
+</head>
+<body>
+  <header class="hud">
+    <div class="brand"><span class="reticle" aria-hidden="true"></span> SYREN <span class="brand-divider">/</span> SKY MISSION</div>
+    <div id="progress" class="progress" hidden aria-hidden="true">
+      <span id="counter">01 / 04</span><span class="progress-bars"><i></i><i></i><i></i><i></i></span>
+    </div>
+  </header>
+  <main>
+    <section class="scene gate" id="gate" aria-labelledby="gate-title">
+      <div class="content">
+        <p class="eyebrow">CLASSIFIED // BIRTHDAY OPERATIONS</p>
+        <h1 id="gate-title">Dostęp do misji</h1>
+        <p id="status" role="status">Otwórz misję przez pełny link z zaproszenia.</p>
+        <button id="retry" class="primary" type="button" hidden>Spróbuj ponownie <span aria-hidden="true">↗</span></button>
+        <noscript>Do otwarcia misji potrzebna jest obsługa JavaScript.</noscript>
+      </div>
+    </section>
+
+    <section class="scene photo-scene briefing" id="briefing" aria-labelledby="briefing-title" hidden>
+      <img class="backdrop" id="photo-1" alt="">
+      <div class="content">
+        <p class="eyebrow">CLASSIFIED // BIRTHDAY OPERATIONS</p>
+        <h1 id="briefing-title" tabindex="-1">SYREN</h1>
+        <p class="subtitle">Otrzymałeś nową misję</p>
+        <p>Kolejny poziom odblokowany.<br>Dowództwo przygotowało dla Ciebie nowe wyzwanie.</p>
+        <button class="primary" type="button" data-scene="1">Przyjmij misję <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section class="scene photo-scene update" id="update" aria-labelledby="update-title" hidden>
+      <img class="backdrop" id="photo-2" alt="">
+      <div class="content">
+        <p class="eyebrow">MISSION UPDATE</p>
+        <h2 id="update-title" tabindex="-1">Zmiana<br>planu</h2>
+        <p>Dotychczas doskonale radziłeś sobie na ziemi.</p>
+        <p>Ale tym razem karabin zostaje w bazie.</p>
+        <p class="emphasis">Twoja następna misja odbędzie się w powietrzu.</p>
+        <button class="primary" type="button" data-scene="2">Odkryj cel misji <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section class="scene aviation" id="reveal" aria-labelledby="reveal-title" hidden>
+      <div class="content">
+        <p class="eyebrow">MISSION UNLOCKED</p>
+        <h2 id="reveal-title" tabindex="-1"><span class="operation">Operation</span>Sky Mission</h2>
+        <p class="subtitle">Lot awionetką Cessna 172</p>
+        <dl class="specs">
+          <div><dt>Lokalizacja</dt><dd>Zamość i okolice</dd></div>
+          <div><dt>Czas misji</dt><dd>30 minut</dd></div>
+          <div><dt>Termin</dt><dd>Do samodzielnego ustalenia</dd></div>
+          <div><dt>Poziom realizmu</dt><dd>100%</dd></div>
+        </dl>
+        <p class="emphasis">Tym razem nie w grze. Naprawdę.</p>
+        <button class="primary" type="button" data-scene="3">Odbierz nagrodę <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="flight-display" aria-hidden="true">
+        <div class="scope">
+          <div class="route"></div>
+          <div class="aircraft-track"><i></i></div>
+          <div class="map-label"><i></i> ZAMOŚĆ</div>
+        </div>
+        <span class="model">CESSNA <b>172</b></span>
+      </div>
+    </section>
+
+    <section class="scene aviation wishes" id="wishes" aria-labelledby="wishes-title" hidden>
+      <div class="content">
+        <p class="eyebrow">MISSION ACCOMPLISHED</p>
+        <h2 id="wishes-title" tabindex="-1"><span class="operation">SYREN,</span> Twoja misja czeka!</h2>
+        <p>Tym razem nie w grze. Naprawdę.</p>
+        <p>Rozejrzyj się. Twój bilet do nieba jest bliżej, niż myślisz.</p>
+        <p class="emphasis">Wszystkiego najlepszego!</p>
+        <button class="primary replay" type="button" data-scene="0"><span aria-hidden="true">↺</span> Przeżyj misję jeszcze raz</button>
+      </div>
+      <article class="mission-card" aria-labelledby="card-title">
+        <div class="card-mark" aria-hidden="true"><div class="aircraft-track"><i></i></div></div>
+        <h3 id="card-title">OPERATION: SKY MISSION</h3>
+        <p class="card-flight">Lot awionetką Cessna 172</p>
+        <ul class="card-details">
+          <li>Zamość i okolice</li>
+          <li>30 minut lotu</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
